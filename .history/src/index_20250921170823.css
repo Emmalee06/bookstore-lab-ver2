@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fac7ff;
+}
+
+header {
+    background-color: #6d3fa3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    padding: 20px;
+    padding-bottom: 80px; 
+}
+
+.books-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.book {
+    width: 200px;
+    height: 350px;
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book img {
+    width: 110px;
+    height: 150px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.book-title {
+    font-size: 14px;
+    margin: 10px 0;
+    line-height: 1.3;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.book-price {
+    font-weight: bold;
+    font-size: 18px;
+    color: #6d3fa3;
+    margin: 10px 0;
+}
+
+.book-link {
+    text-decoration: none;
+}
+
+.book span {
+    display: block;
+    background-color: #5986d4;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.book span:hover {
+    background-color: #0056b3;
+}
+
+.add-button {
+    width: 200px;
+    height: 350px;
+    background-color: white;
+    border: 2px dashed gray;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-button:hover {
+    background-color: #d6cbe0;
+}
+
+.add-button h2 {
+    font-size: 48px;
+    margin: 0;
+    color: #6d3fa3;
+}
+
+.add-button p {
+    margin: 10px 0 0 0;
+    color: #6d3fa3;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #6d3fa3;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: bottom: 0;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
